@@ -1,0 +1,16 @@
+[project]
+name = "reddit-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=4.8.5",
+    "fastapi>=0.136.1",
+    "kaggle>=2.1.2",
+    "peft>=0.19.1",
+    "praw>=7.8.1",
+    "torch>=2.11.0",
+    "transformers>=5.8.1",
+    "uvicorn>=0.46.0",
+]
